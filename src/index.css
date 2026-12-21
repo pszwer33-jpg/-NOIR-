@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #0a0a0c;
+  --color-charcoal: #111114;
+  --color-surface: #16161b;
+  --color-surface-hover: #1d1d24;
+  --color-champagne: #d4af72;
+  --color-champagne-light: #e7c996;
+  --color-champagne-dim: #9c7e4c;
+  --color-ivory: #f5f2ec;
+  --color-ash: #b7b0a3;
+  --color-stone: #817a6f;
+  --color-hairline: rgba(212, 175, 114, 0.16);
+  --color-hairline-subtle: rgba(255, 255, 255, 0.08);
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Thai", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+@layer base {
+  html {
+    background-color: #0a0a0c;
+    color: #f5f2ec;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+    letter-spacing: 0.008em;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  *:focus-visible {
+    outline: 1.5px solid #d4af72;
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.noire-card-surface {
+  background: linear-gradient(180deg, rgba(22, 22, 27, 0.96) 0%, rgba(15, 15, 19, 0.98) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.075);
+}
+
+.noire-card-gold {
+  background: linear-gradient(135deg, rgba(32, 26, 18, 0.96) 0%, rgba(16, 15, 17, 0.98) 100%);
+  border: 1px solid rgba(212, 175, 114, 0.28);
+}
+
+.member-card-black {
+  background:
+    radial-gradient(circle at 85% 15%, rgba(212, 175, 114, 0.14), transparent 42%),
+    linear-gradient(135deg, #161619 0%, #09090b 55%, #121216 100%);
+  border: 1px solid rgba(212, 175, 114, 0.24);
+}
+
+.member-card-gold {
+  background:
+    radial-gradient(circle at 18% 12%, rgba(242, 214, 158, 0.28), transparent 48%),
+    linear-gradient(135deg, #2b2214 0%, #17120c 48%, #322616 100%);
+  border: 1px solid rgba(212, 175, 114, 0.52);
+}
+
+.member-card-signature {
+  background:
+    radial-gradient(circle at 82% 20%, rgba(235, 210, 168, 0.34), transparent 45%),
+    radial-gradient(circle at 10% 90%, rgba(166, 128, 69, 0.22), transparent 50%),
+    linear-gradient(135deg, #1c1814 0%, #0b0a09 42%, #241d15 100%);
+  border: 1px solid rgba(231, 201, 150, 0.65);
+}
+
+/* Custom subtle dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 114, 0.26);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 114, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

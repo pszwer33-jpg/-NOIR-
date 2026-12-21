@@ -1,0 +1,6 @@
+{
+  "name": "NOIRÉ",
+  "description": "NOIRÉ — Beyond The Ordinary. แพลตฟอร์มดิจิทัลและระบบบริหารจัดการ Luxury Lounge & Dining ครบวงจรในกรุงเทพมหานคร พร้อมระบบสมาชิก จองโต๊ะ แผนผังร้าน แกลเลอรี 360° และ Dashboard ผู้บริหาร",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
